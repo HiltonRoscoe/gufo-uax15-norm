@@ -1,0 +1,23 @@
+@prefix uax15: <https://hiltonroscoe.com/ns/gufo/uax15#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/uax15#clauses> a owl:Ontology ;
+    dc:title "gUFO-Unicode Normalization Forms clause manifest"@en ;
+    rdfs:comment "Leaf-clause enumeration for the pinned UAX #15 revision 58. Numbers and headings only. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
+
+uax15:Clause-1-2-normalization-forms a cov:Clause ;
+    cov:clauseNumber "1-2-normalization-forms" ;
+    cov:clauseTitle "1.2 Normalization Forms" ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" .
+
+uax15:Clause-1-3-description-of-the-normalization-process a cov:Clause ;
+    cov:clauseNumber "1-3-description-of-the-normalization-process" ;
+    cov:clauseTitle "1.3 Description of the Normalization Process" ;
+    cov:isLeaf true ;
+    cov:isNormative true ;
+    cov:owningPhase "P2" .

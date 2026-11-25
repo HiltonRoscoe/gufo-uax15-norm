@@ -1,0 +1,58 @@
+FILE references/tr15-58.html
+SECTIONS
+unicode-standard-annex-15		Unicode® Standard Annex #15
+unicode-normalization-forms		Unicode Normalization Forms
+summary	unicode-normalization-forms	Summary
+status	unicode-normalization-forms	Status
+contents	unicode-normalization-forms	Contents
+1-introduction	unicode-normalization-forms	1  Introduction 
+1-1-canonical-and-compatibility-equivalence	1-introduction	1.1  Canonical and Compatibility Equivalence 
+1-2-normalization-forms	1-introduction	1.2  Normalization Forms 
+1-3-description-of-the-normalization-process	1-introduction	1.3  Description of the Normalization Process 
+1-4-concatenation-of-normalized-strings	1-introduction	1.4  Concatenation of Normalized Strings 
+2-notation	unicode-normalization-forms	2  Notation 
+3-versioning-and-stability	unicode-normalization-forms	3  Versioning and Stability 
+4-conformance	unicode-normalization-forms	4  Conformance 
+5-composition-exclusion	unicode-normalization-forms	5  Composition      Exclusion 
+5-1-composition-exclusion-types	5-composition-exclusion	5.1  Composition Exclusion     Types 
+script-specific-exclusions	5-1-composition-exclusion-types	Script-specific Exclusions
+post-composition-version-exclusions	5-1-composition-exclusion-types	Post Composition Version Exclusions
+singleton-exclusions	5-1-composition-exclusion-types	Singleton Exclusions
+non-starter-decomposition-exclusions	5-1-composition-exclusion-types	Non-starter Decomposition Exclusions
+5-2-composition-exclusion-data-files	5-composition-exclusion	5.2       Composition     Exclusion Data Files 
+6-examples-and-charts	unicode-normalization-forms	6  Examples and Charts 
+basic-examples	6-examples-and-charts	Basic Examples
+effect-of-compatibility-decompositions	6-examples-and-charts	Effect of Compatibility Decompositions
+7-design-goals	unicode-normalization-forms	7  Design Goals 
+goal-1-uniqueness	7-design-goals	Goal 1: Uniqueness
+goal-2-stability	7-design-goals	Goal 2: Stability
+goal-3-efficiency	7-design-goals	Goal 3: Efficiency
+8-legacy-encodings	unicode-normalization-forms	8  Legacy Encodings 
+9-detecting-normalization-forms	unicode-normalization-forms	9  Detecting Normalization Forms 
+9-1-stable-code-points	9-detecting-normalization-forms	9.1  Stable Code Points 
+9-2-normalization-contexts-requiring-care-in-optimization	9-detecting-normalization-forms	9.2  Normalization Contexts Requiring Care in Optimization 
+10-respecting-canonical-equivalence	unicode-normalization-forms	10  Respecting Canonical Equivalence 
+11-stability-prior-to-unicode-4-1	unicode-normalization-forms	11  Stability Prior to Unicode 4.1 
+11-1-stability-of-normalized-forms	11-stability-prior-to-unicode-4-1	11.1  Stability of Normalized    Forms 
+11-2-stability-of-the-normalization-process	11-stability-prior-to-unicode-4-1	11.2     Stability of the Normalization Process 
+11-3-guaranteeing-process-stability	11-stability-prior-to-unicode-4-1	11.3  Guaranteeing Process    Stability 
+11-4-forbidding-characters	11-stability-prior-to-unicode-4-1	11.4  Forbidding Characters 
+11-5-corrigendum-5-sequences	11-stability-prior-to-unicode-4-1	11.5  Corrigendum 5 Sequences 
+12-stabilized-strings	unicode-normalization-forms	12  Stabilized Strings 
+12-1-normalization-process-for-stabilized-strings	12-stabilized-strings	12.1       Normalization Process for Stabilized Strings 
+13-stream-safe-text-format	unicode-normalization-forms	13  Stream-Safe Text Format 
+13-1-buffering-with-unicode-normalization	13-stream-safe-text-format	13.1  Buffering with Unicode Normalization 
+14-implementation-notes	unicode-normalization-forms	14  Implementation Notes 
+14-1-optimization-strategies	14-implementation-notes	14.1  Optimization Strategies 
+14-1-1-quick-check-for-nfc	14-1-optimization-strategies	14.1.1  Quick Check for NFC 
+14-1-2-optimizing-tables-for-nfc-composition	14-1-optimization-strategies	14.1.2  Optimizing Tables for NFC Composition 
+14-1-3-optimizing-tables-for-nfd-quick-check	14-1-optimization-strategies	14.1.3  Optimizing Tables for NFD Quick Check 
+14-1-4-hangul-decomposition-and-composition	14-1-optimization-strategies	14.1.4  Hangul Decomposition and Composition 
+14-2-code-samples	14-implementation-notes	14.2  Code Samples 
+appendix-a-intellectual-property-considerations	unicode-normalization-forms	Appendix A:  Intellectual Property   Considerations 
+acknowledgments	unicode-normalization-forms	 Acknowledgments 
+references	unicode-normalization-forms	 References 
+modifications	unicode-normalization-forms	 Modifications 
+revision-58-kw	modifications	Revision 58 [KW]
+PRODUCTIONS
+PROVISIONS

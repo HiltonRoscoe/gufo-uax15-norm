@@ -1,0 +1,36 @@
+@prefix uax15: <https://hiltonroscoe.com/ns/gufo/uax15#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/uax15#> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-Unicode Normalization Forms spine"@en ;
+    rdfs:comment """
+        Phase 1 spine. gUFO and markup are imported. No other ontology is imported.
+        No domain class is declared in this module.
+
+        Reference rows, before any axiom of a construct:
+        markup is the queue edge. Import https://hiltonroscoe.com/ns/gufo/markup#.
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in that ontology.
+        The pinned edition is UAX #15 revision 58, 2026-08-12, Unicode 18.0.0,
+        https://www.unicode.org/reports/tr15/tr15-58.html.
+        The undated latest URL is not this pin.
+        The Unicode Standard, Version 18.0.0, section 3.11, is T4: citation, not an import.
+        UAX #44, the character database for that version, is T4: citation, not an import.
+        ISO/IEC 10646 is T4: citation. No local text is pinned. Not an import.
+        The four normalization forms are encoded in ontology/normalization-forms.ttl.
+        The character-by-character algorithm is recorded there, not axiomatized.
+        uax15:specQuote is declared for local fidelity checks and must stay unused.
+        Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber, declared below.
+    """@en .
+
+uax15:specQuote a owl:AnnotationProperty ;
+    rdfs:label "specification quotation"@en ;
+    rdfs:comment "Local fidelity annotation. Committed files contain zero triples of this property."@en .
+
+# Shared coverage vocabulary. Declared here so this module is OWL 2 DL.
+# This module does not import https://hiltonroscoe.com/ns/gufo/coverage#.
+cov:clauseNumber a owl:AnnotationProperty .

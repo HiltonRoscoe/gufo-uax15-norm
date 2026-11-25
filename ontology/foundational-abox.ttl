@@ -1,0 +1,27 @@
+@prefix uax15: <https://hiltonroscoe.com/ns/gufo/uax15#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/uax15#foundational-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/uax15#> , <http://purl.org/nemo/gufo#> ;
+    dc:title "gUFO-Unicode Normalization Forms spine examples"@en ;
+    rdfs:comment "Citation individuals for the pinned edition and the documents the normalization algorithm depends on. This module declares no domain class."@en .
+
+# T4 citations. No owl:imports of an ontology for these works.
+uax15:annex15 a markup:NormativePublication , markup:HostSpecification ;
+    rdfs:label "UAX #15 revision 58"@en ;
+    rdfs:comment "Unicode Standard Annex #15, Unicode Normalization Forms, revision 58, dated 2026-08-12, the annex of Unicode 18.0.0. This is the pinned edition. The undated latest URL is not this edition."@en .
+
+uax15:unicodeStandard a markup:ReferencedPublication ;
+    rdfs:label "The Unicode Standard, Version 18.0.0"@en ;
+    rdfs:comment "Cited edition. Section 3.11 states the formal normalization algorithm. T4: no ontology of this standard is imported."@en .
+
+uax15:uax44 a markup:ReferencedPublication ;
+    rdfs:label "UAX #44 for Unicode 18.0.0"@en ;
+    rdfs:comment "Cited specification of the character database for Unicode 18.0.0, including decomposition mappings and canonical combining classes. T4: no ontology is imported."@en .
+
+uax15:isoIec10646 a markup:InternationalStandard , markup:ReferencedPublication ;
+    rdfs:label "ISO/IEC 10646"@en ;
+    rdfs:comment "Cited coded character set. No local text is pinned. T4: not imported, and no character class is declared in this ontology."@en .
