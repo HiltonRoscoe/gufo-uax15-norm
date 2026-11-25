@@ -1,0 +1,53 @@
+@prefix uax15: <https://hiltonroscoe.com/ns/gufo/uax15#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Reference rows, before any axiom.
+# markup and gUFO are imported through the spine. No other ontology is imported.
+# The four normalization forms are a closed enumeration of abstract individuals.
+# Particular: abstract individual. Stereotype: gufo:AbstractIndividualType.
+# They are not a quality, not a relator, and not an event.
+# The character-by-character algorithm is not a class. It is recorded: it reads
+# the Unicode character database, and ISO/IEC 10646 has no local text.
+# T4 for the Unicode Standard, UAX #44, and ISO/IEC 10646. Not an import.
+<https://hiltonroscoe.com/ns/gufo/uax15#normalization-forms> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/uax15#> ;
+    dc:title "gUFO-Unicode Normalization Forms normalization forms"@en ;
+    rdfs:comment "Phase 2. The four normalization forms, and no other domain class."@en .
+
+cov:clauseNumber a owl:AnnotationProperty .
+skos:definition a owl:AnnotationProperty .
+
+uax15:NormalizationForm a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "normalization form"@en ;
+    skos:definition "An abstract individual that names one Unicode normalization form."@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The annex defines four forms and no fifth. The set is closed."@en ;
+    cov:clauseNumber "1-2-normalization-forms" ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:oneOf ( uax15:nfd uax15:nfc uax15:nfkd uax15:nfkc )
+    ] .
+
+[] a owl:AllDifferent ;
+    owl:members ( uax15:nfd uax15:nfc uax15:nfkd uax15:nfkc ) .
+
+uax15:nfd a uax15:NormalizationForm , gufo:AbstractIndividual ;
+    rdfs:label "NFD"@en ;
+    rdfs:comment "Canonical decomposition. Precomposed characters are replaced by their canonical parts, and combining marks are placed in canonical order."@en .
+
+uax15:nfc a uax15:NormalizationForm , gufo:AbstractIndividual ;
+    rdfs:label "NFC"@en ;
+    rdfs:comment "Canonical decomposition followed by canonical composition."@en .
+
+uax15:nfkd a uax15:NormalizationForm , gufo:AbstractIndividual ;
+    rdfs:label "NFKD"@en ;
+    rdfs:comment "Compatibility decomposition. Compatibility distinctions are removed, and combining marks are placed in canonical order."@en .
+
+uax15:nfkc a uax15:NormalizationForm , gufo:AbstractIndividual ;
+    rdfs:label "NFKC"@en ;
+    rdfs:comment "Compatibility decomposition followed by canonical composition."@en .

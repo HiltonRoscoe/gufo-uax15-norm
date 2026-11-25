@@ -1,0 +1,48 @@
+@prefix uax15: <https://hiltonroscoe.com/ns/gufo/uax15#> .
+@prefix cq: <https://hiltonroscoe.com/ns/gufo/cq#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/uax15#normalization-forms-cq> a owl:Ontology ;
+    dc:title "gUFO-Unicode Normalization Forms normalization-form questions"@en ;
+    rdfs:comment "Positive: the four forms are normalization forms and abstract individuals. Negative: a fifth form, different from those four, makes the ontology inconsistent."@en .
+
+<https://hiltonroscoe.com/ns/gufo/uax15#cq-four-forms> a cq:Question ;
+    cq:id "four-normalization-forms" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 4 ;
+    cq:sparql """
+        PREFIX uax15: <https://hiltonroscoe.com/ns/gufo/uax15#>
+        SELECT ?form WHERE {
+            VALUES ?form { uax15:nfd uax15:nfc uax15:nfkd uax15:nfkc }
+            ?form a uax15:NormalizationForm .
+        }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/uax15#cq-forms-are-abstract> a cq:Question ;
+    cq:id "forms-are-abstract-individuals" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX uax15: <https://hiltonroscoe.com/ns/gufo/uax15#>
+        PREFIX gufo: <http://purl.org/nemo/gufo#>
+        ASK {
+            uax15:nfd a gufo:AbstractIndividual .
+            uax15:nfc a gufo:AbstractIndividual .
+            uax15:nfkd a gufo:AbstractIndividual .
+            uax15:nfkc a gufo:AbstractIndividual .
+        }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/uax15#cq-fifth-form> a cq:Question ;
+    cq:id "fifth-normalization-form" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """@prefix uax15: <https://hiltonroscoe.com/ns/gufo/uax15#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+uax15:notANormalizationForm a uax15:NormalizationForm ;
+    owl:differentFrom uax15:nfd, uax15:nfc, uax15:nfkd, uax15:nfkc .""" .

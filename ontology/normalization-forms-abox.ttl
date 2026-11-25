@@ -1,0 +1,8 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/uax15#normalization-forms-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/uax15#> , <https://hiltonroscoe.com/ns/gufo/uax15#normalization-forms> ;
+    dc:title "gUFO-Unicode Normalization Forms normalization-form examples"@en ;
+    rdfs:comment "The four forms are definitional individuals in the T-box. This A-box adds no further individual. A fifth form is the inconsistency probe in the competency catalog, not an asserted axiom."@en .

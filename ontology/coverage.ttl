@@ -1,0 +1,19 @@
+@prefix uax15: <https://hiltonroscoe.com/ns/gufo/uax15#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/uax15#coverage> a owl:Ontology ;
+    dc:title "gUFO-Unicode Normalization Forms clause coverage"@en ;
+    rdfs:comment "One registry entry per manifest leaf. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
+
+uax15:Coverage-1-2-normalization-forms a cov:ClauseCoverage ;
+    cov:clauseNumber "1-2-normalization-forms" ;
+    cov:status "encoded" ;
+    cov:addressedBy uax15:NormalizationForm .
+
+uax15:Coverage-1-3-description-of-the-normalization-process a cov:ClauseCoverage ;
+    cov:clauseNumber "1-3-description-of-the-normalization-process" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The character-by-character normalization algorithm reads decomposition mappings and canonical combining classes from the Unicode character database for Unicode 18.0.0, and the coded character set is ISO/IEC 10646, which has no local text. OWL 2 DL cannot state that walk over the character tables." .
