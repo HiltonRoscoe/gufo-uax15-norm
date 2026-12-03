@@ -1,0 +1,7 @@
+{
+  "title": "gufo-uax15-norm",
+  "modules": {
+    "foundational": "foundational.ttl",
+    "normalization-forms": "normalization-forms.ttl"
+  }
+}
